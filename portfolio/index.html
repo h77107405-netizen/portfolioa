@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Faizul Rahman | Aspiring Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Faizul Rahman, an aspiring Full-Stack Developer skilled in Django, JavaScript, PostgreSQL, and more. Modern, minimal, recruiter-friendly, and fully responsive.">
+    <meta name="keywords" content="Faizul Rahman, Full-Stack Developer, Django, JavaScript, Portfolio, Web Developer, React, Node.js, PostgreSQL, MongoDB">
+    <meta name="author" content="Faizul Rahman">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <!-- Loading Animation -->
+    <div id="loader" class="loader">
+        <div class="spinner"></div>
+    </div>
+    <!-- Navigation Bar -->
+    <nav id="navbar" class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">Faizul Rahman</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="theme-toggle" aria-label="Toggle dark/light theme"><i class="fas fa-moon"></i></button>
+                <button class="hamburger" id="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section id="home" class="hero section">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Hi, I'm <span class="highlight">Faizul Rahman</span></h1>
+                <h2 class="typing-animation"><span id="typed"></span></h2>
+                <p class="intro">Aspiring Full-Stack Developer passionate about building modern, scalable web applications. I love solving problems and learning new technologies.</p>
+                <div class="hero-buttons">
+                    <a href="assets/Faizul_Rahman_Resume.pdf" class="btn" download>Download Resume</a>
+                    <a href="#projects" class="btn btn-outline">View Projects</a>
+                    <a href="#contact" class="btn btn-contact">Contact Me</a>
+                </div>
+                <div class="scroll-indicator">
+                    <span>Scroll Down</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="images/profile.jpg" alt="Faizul Rahman profile photo" class="profile-img zoomable" id="profile-img-hero">
+            </div>
+        </div>
+        <div class="animated-bg"></div>
+    </section>
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container about-container">
+            <div class="about-img">
+                <img src="images/profile.jpg" alt="Faizul Rahman profile photo" class="profile-img zoomable" id="profile-img-about">
+            </div>
+                <!-- Image Zoom Modal -->
+                <div id="img-modal" class="img-modal">
+                    <span class="img-modal-close" id="img-modal-close">&times;</span>
+                    <img class="img-modal-content" id="img-modal-content" alt="Full Size Profile Image">
+                </div>
+            <div class="about-content">
+                <h2>About Me</h2>
+                <p class="about-text" id="about-text">
+                    I am passionate about web development and love building modern, scalable applications. With experience in Django, PostgreSQL, and JavaScript, I enjoy solving complex problems and continuously learning new technologies. My goal is to create impactful digital solutions and grow as a Full-Stack Developer.
+                </p>
+                <button class="read-more-btn" id="read-more-btn">Read More</button>
+            </div>
+        </div>
+    </section>
+    <!-- Skills Section -->
+    <section id="skills" class="skills section">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Programming</h3>
+                    <div class="skill-bar"><span>Python</span><div class="progress" data-progress="90"></div></div>
+                    <div class="skill-bar"><span>JavaScript</span><div class="progress" data-progress="85"></div></div>
+                    <div class="skill-bar"><span>C</span><div class="progress" data-progress="70"></div></div>
+                    <div class="skill-bar"><span>HTML</span><div class="progress" data-progress="95"></div></div>
+                    <div class="skill-bar"><span>CSS</span><div class="progress" data-progress="90"></div></div>
+                </div>
+                <div class="skill-card">
+                    <h3>Frameworks & Tools</h3>
+                    <div class="skill-bar"><span>Django</span><div class="progress" data-progress="85"></div></div>
+                    <div class="skill-bar"><span>React</span><div class="progress" data-progress="80"></div></div>
+                    <div class="skill-bar"><span>Node.js</span><div class="progress" data-progress="75"></div></div>
+                    <div class="skill-bar"><span>Bootstrap</span><div class="progress" data-progress="80"></div></div>
+                    <div class="skill-bar"><span>Git</span><div class="progress" data-progress="85"></div></div>
+                    <div class="skill-bar"><span>GitHub</span><div class="progress" data-progress="85"></div></div>
+                </div>
+                <div class="skill-card">
+                    <h3>Databases</h3>
+                    <div class="skill-bar"><span>PostgreSQL</span><div class="progress" data-progress="80"></div></div>
+                    <div class="skill-bar"><span>MongoDB</span><div class="progress" data-progress="75"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects section">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>To-Do List Web Application</h3>
+                        <p class="project-tech">Django, PostgreSQL, HTML, CSS, JavaScript</p>
+                        <ul class="project-features">
+                            <li>CRUD operations</li>
+                            <li>Task creation and deletion</li>
+                            <li>Responsive UI</li>
+                            <li>Database integration</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/FaizulRahman786/RAHMAN.TO-DO-LIST.git" class="btn btn-outline" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://rahman-to-do-list.onrender.com" class="btn btn-outline" target="_blank" rel="noopener">Live Demo</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Restaurant Website – Anamika Sweet</h3>
+                        <p class="project-tech">HTML, CSS, JavaScript, Bootstrap, Unsplash API. MongoDB, Node.js, Express.js</p>
+                        <ul class="project-features">
+                            <li>Menu display</li>
+                            <li>Food cards</li>
+                            <li>Search functionality</li>
+                            <li>WhatsApp contact button</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/FaizulRahman786/rahman786.git" class="btn btn-outline" target="_blank" rel="noopener"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="https://rahmanrestaurant.netlify.app" class="btn btn-outline" target="_blank" rel="noopener">Live Demo</a>
+                    </div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Restaurant Website – Rahman Cafe</h3>
+                        <p class="project-tech">HTML, CSS, JavaScript, Bootstrap, Unsplash API, and Vibe Coding</p>
+                        <ul class="project-features">
+                            <li>Dynamic images using API</li>
+                            <li>Navigation menu</li>
+                            <li>Search functionality</li>
+                            <li>Responsive layout</li>
+                        </ul>
+                    </div>
+                    <div class="project-links">
+                        <a href="#" class="btn btn-outline" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+                        <a href="#" class="btn btn-outline" target="_blank">Live Demo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Education Section -->
+    <section id="education" class="education section">
+        <div class="container">
+            <h2>Education</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>B.Tech – Computer Science and Engineering</h3>
+                        <p>Lovely Professional University</p>
+                        <span>2025 – 2029</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Secondary – Science</h3>
+                        <p>High School Fatuha</p>
+                        <span>80%</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <h3>Secondary School</h3>
+                        <p>De Paul Public School</p>
+                        <span>90.40%</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container">
+            <h2>Contact</h2>
+            <form id="contact-form" class="contact-form" autocomplete="off" novalidate>
+                <div class="form-group">
+                    <input type="text" id="name" name="name" placeholder="Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" id="phone" name="phone" placeholder="Phone Number" required pattern="[0-9]{10,15}">
+                </div>
+                <div class="form-group">
+                    <textarea id="message" name="message" placeholder="Message" required></textarea>
+                </div>
+                <button type="submit" class="btn">Send Message</button>
+                <div id="form-message"></div>
+            </form>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> 7858062571</p>
+                <p><i class="fas fa-envelope"></i> rahmanadnan412@gmail.com</p>
+                <p><i class="fas fa-map-marker-alt"></i> Patna, Bihar</p>
+                <div class="social-links">
+                    <a href="https://github.com/FaizulRahman786" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://linkedin.com/in/faizul-rahman-87974b397" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=rahmanadnan412@gmail.com" target="_blank" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="scroll-to-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Faizul Rahman</p>
+            <p>Built with HTML, CSS and JavaScript</p>
+        </div>
+    </footer>
+</body>
+</html>
